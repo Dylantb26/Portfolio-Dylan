@@ -4,11 +4,12 @@ import AboutMe from './Pages/AboutMe/AboutMe';
 import Skils from './Pages/Skils/Skils';
 import Projects from './Pages/Projects/Projects';
 import WorkingHistory from './Pages/History/History';
-
+import WelcomePopup from "./Components/PopUps/WelcomePopup";
 
 function App() {
   return (
     <HashRouter>
+      <WelcomePopup />
       <Routes>
         <Route path="/" element={<Index />} />
         <Route path="/about" element={<AboutMe />} />

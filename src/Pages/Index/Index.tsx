@@ -18,6 +18,7 @@ function Index() {
       <div className="d-flex flex-column align-items-center">
         <h1>{t('Title')}</h1>
         <h5>{t('subtitle')}</h5>
+        <p className="mb-5" style={{ width: '50%' }} >{t('Introduction')}</p>
 
 
         <h6>{t('NoImage')}</h6>
@@ -25,7 +26,7 @@ function Index() {
 
 
         <div className="d-flex gap-4 mt-5 justify-content-center">
-          <a href="https://github.com/Dylantb26" target="_blank" rel="noopener noreferrer" className="btn btn-dark btn-lg rounded-pill px-5 py-3">
+          <a href="https://github.com/Dylantb26" target="_blank" rel="noopener noreferrer" className="btn btn-outline-primary btn-lg rounded-pill px-5 py-3 border border-primary">
             {t('ViewGitHub')}
           </a>
         </div>

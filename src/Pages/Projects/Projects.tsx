@@ -41,6 +41,7 @@ function Projects() {
                     GitHub Repo
                   </a>
                 </div>
+                
               </div>
             </div>
           </div>
@@ -55,6 +56,16 @@ function Projects() {
                 <p className="project-description">
                   {t('DesktopComputer-Discription')}
                 </p>
+              </div>
+            </div>
+          </div>
+
+          <div className="col-md-6">
+            <div className="card project-card border-success h-100">
+              <div className="card-body">
+                <h5 className="card-title">Ping Pong</h5>
+                <p className="project-meta"></p>
+                <p className="project-meta">Dec 2026</p>
               </div>
             </div>
           </div>
