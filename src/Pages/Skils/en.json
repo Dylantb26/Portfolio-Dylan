@@ -5,8 +5,6 @@
   "Basic": "Basic",
   "Intermediate": "Intermediate",
   "advanced": "Advanced",
-  "months": "months",
-  "years": "years",
   "WorkFlow": "WorkFlow",
   "Testing": "Testing and Debugging of software applications",
   "Programing_Software": "Programming Software",
@@ -15,5 +13,5 @@
   "Languages": "Languages",
   "Dutch": "Dutch (native)",
   "English": "English",
-  "Other_Skills": "Other Skills"
+  "Other_Skills": "Other computer Skills"
 }

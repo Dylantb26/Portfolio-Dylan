@@ -5,8 +5,6 @@
   "Basic": "Basis",
   "Intermediate": "Gemiddeld",
   "advanced": "Gevorderd",
-  "months": "Maanden",
-  "years": "jaren",
   "WorkFlow": "Werkstroom",
   "Testing": "Testing en Debugging van software applicaties",
   "Programing_Software": "Programmeersoftware",
@@ -15,5 +13,5 @@
   "Languages": "Talen",
   "Dutch": "Nederlands (eerste taal)",
   "English": "Engels",
-  "Other_Skills": "Andere vaardigheden"
+  "Other_Skills": "Andere computer vaardigheden"
 }

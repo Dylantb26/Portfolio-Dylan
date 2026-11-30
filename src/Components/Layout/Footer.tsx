@@ -1,6 +1,6 @@
 import './../../Style/Global.css';
 import { Link } from 'react-router-dom';
-import { useContext} from 'react';
+import { useContext } from 'react';
 import { LanguageContext } from '../../Context/LanguageContext';
 
 function Footer() {
@@ -8,7 +8,7 @@ function Footer() {
   var currentYear = new Date().getFullYear();
 
   return (
-    <footer id="Footer" className="py-4">
+    <footer id="Footer" className="py-4 bg-success">
       <div className="container d-flex flex-column flex-md-row justify-content-between text-center text-md-start">
         <div className="mb-3 mb-md-0">
           <h5>{t('FooterContact')}</h5>

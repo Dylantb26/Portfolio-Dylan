@@ -27,7 +27,7 @@ function History() {
 
 
           <div className="col-md-6">
-            <div className="card history-card h-100">
+            <div className="card history-card h-100 border-success">
               <div className="card-body">
                 <h5 className="card-title">Compad software ({t('Internship')})</h5>
                 <p className="history-meta">Start: Sep 2025 - End: Jan 2026</p>
@@ -48,7 +48,7 @@ function History() {
 
 
           <div className="col-md-6">
-            <div className="card history-card h-100">
+            <div className="card history-card border-success h-100">
               <div className="card-body">
                 <h5 className="card-title">Crossmedia House ({t('Internship')})</h5>
                 <p className="history-meta">Start: Feb 2024 - End: Jun 2024</p>
@@ -69,11 +69,11 @@ function History() {
 
 
           <div className="col-md-6">
-            <div className="card history-card h-100">
+            <div className="card history-card border-success h-100">
               <div className="card-body">
                 <h5 className="card-title">ROC van Twente ({t('Education')})</h5>
                 <h6>{t('Roc-Van_twente-Education')}</h6>
-                <p className="history-meta">Start: Jan 2022 - End: Jun 2026</p>
+                <p className="history-meta">Start: Aug 2022 - End: Jun 2026</p>
 
                 <p className="history-section">
                   <strong>{t('Description')}:</strong><br />

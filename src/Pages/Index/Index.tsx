@@ -18,9 +18,9 @@ function Index() {
       <div className="d-flex flex-column align-items-center">
         <h1>{t('Title')}</h1>
         <h5>{t('subtitle')}</h5>
+
+
         <h6>{t('NoImage')}</h6>
-
-
         <img src={DylanImg} alt="no image found" className='' style={{ display: "none" }} />
 
 
@@ -29,13 +29,6 @@ function Index() {
             {t('ViewGitHub')}
           </a>
         </div>
-
-
-        <div className="col-md-4 mt-5 justify-content-center">
-          <h5>{t('LinkedinNotice')}</h5>
-          <h6>{t('LinkedinText')}</h6>
-        </div>
-
 
       </div>
     </Layout >

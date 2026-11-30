@@ -26,11 +26,11 @@ function Projects() {
         <div className="row g-4">
 
           <div className="col-md-6">
-            <div className="card project-card h-100">
+            <div className="card project-card border-success h-100">
               <div className="card-body">
                 <h5 className="card-title">Portfolio Website</h5>
-                <p className="project-meta">Personal project</p>
-                <p className="project-meta">Year: 2026</p>
+                <p className="project-meta">{t('PersonalProject')}</p>
+                <p className="project-meta">Feb 2025</p>
 
                 <p className="project-description">
                   {t('PortfolioWebsite-Discription')}
@@ -46,11 +46,11 @@ function Projects() {
           </div>
 
           <div className="col-md-6">
-            <div className="card project-card h-100">
+            <div className="card project-card border-success h-100">
               <div className="card-body">
                 <h5 className="card-title">Desktop Computer</h5>
-                <p className="project-meta">Personal project</p>
-                <p className="project-meta">Year: 2026</p>
+                <p className="project-meta">{t('PersonalProject')}</p>
+                <p className="project-meta">Oct 2025</p>
 
                 <p className="project-description">
                   {t('DesktopComputer-Discription')}

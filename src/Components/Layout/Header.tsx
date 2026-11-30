@@ -2,15 +2,15 @@ import './../../Style/Global.css';
 import ColorSwitch from '../ColerSwitch/ColerSwitch';
 import LanguageSwitcher from '../LanguageSwitch/LanguageSwitcher';
 import { Link } from 'react-router-dom';
-import { useContext} from 'react';
+import { useContext } from 'react';
 import { LanguageContext } from '../../Context/LanguageContext';
 
 function Header() {
-const { t } = useContext(LanguageContext);  
+  const { t } = useContext(LanguageContext);
   return (
     <nav
       id="Header"
-      className="navbar navbar-expand-lg navbar-light px-4 py-3"
+      className="navbar navbar-expand-lg navbar-light bg-success px-4 py-3"
     >
       <div className="container-fluid d-flex align-items-center justify-content-between">
 
@@ -19,7 +19,7 @@ const { t } = useContext(LanguageContext);
         </Link>
 
         <button
-          className="navbar-toggler"
+          className="navbar-toggler bg-primary border-primary"
           type="button"
           data-bs-toggle="collapse"
           data-bs-target="#navbarNav"
@@ -56,7 +56,7 @@ const { t } = useContext(LanguageContext);
                 {t('HeaderHistory')}
               </Link>
             </li>
-            
+
             <li className="nav-item">
               <Link to="/projects" className="nav-link">
                 {t('HeaderProjects')}
@@ -66,6 +66,9 @@ const { t } = useContext(LanguageContext);
           </ul>
 
           <ul className="navbar-nav mb-2 mb-lg-0 d-flex align-items-center ms-auto">
+            <li className="nav-item ms-3" >
+              <h6 className="m-0"> Flashbang --&gt;</h6>
+            </li>
 
             <li className="nav-item ms-3">
               <h6 className="m-0">{t('Light')}</h6>
