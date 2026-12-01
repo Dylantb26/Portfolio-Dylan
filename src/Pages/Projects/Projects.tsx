@@ -60,7 +60,7 @@ function Projects() {
             </div>
           </div>
 
-          <div className="col-md-6">
+          <div className="col-md-6" style={{ display: "none" }}>
             <div className="card project-card border-success h-100">
               <div className="card-body">
                 <h5 className="card-title">Ping Pong</h5>
